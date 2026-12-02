@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T11:39:41+00:00",
+  "generated_at_utc": "2026-12-02T18:05:17+00:00",
   "fx_to_usd": {
     "AUD": 0.65,
     "INR": 0.012,
@@ -42,13 +42,6 @@
       "usd_market_cap": null,
       "news": [
         {
-          "date": "2026.12.01",
-          "title": "Silvia Ramenzoni has been appointed as SVP Contracting for Europe at WebBeds",
-          "source": "Hospitality Net",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CQng1YVBCWEx1VjRBRGEwU3hEUVBlUVR3cjJuQ3BqR3V3MEVwTW1mN2xZMW5aX2NDMmlHTGh5VkloZFJIOE9qdG5hSjVZQTA1X0dRMFZqbkhpZTR5UVF1OFYwbUc3MGR3azRhU2gwSFVSVWV5c3kw?oc=5",
-          "summary": ""
-        },
-        {
           "date": "2026.11.26",
           "title": "WebBeds Group Limited (WEB.AX) Stock Price, News, Quote & History",
           "source": "Yahoo! Finance Canada",
@@ -56,17 +49,24 @@
           "summary": ""
         },
         {
-          "date": "2026.11.29",
-          "title": "Webbeds Group Limited (WEB/AUD) Stock Price Prediction for 2026, 2030-2040",
-          "source": "Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92dlk5SnBBRE91OFM0WENWaGF6LWxneHNmcUtkbFBmdlduOXBRZlhNanh0ZWdHU3dubkRMdWlsRVI2eGNPMTlWU0lXS0dCM1NNTUdGLTZlWkFJT19NajNwNVFvRQ?oc=5",
+          "date": "2026.12.01",
+          "title": "Silvia Ramenzoni has been appointed as SVP Contracting for Europe at WebBeds",
+          "source": "Hospitality Net",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CQng1YVBCWEx1VjRBRGEwU3hEUVBlUVR3cjJuQ3BqR3V3MEVwTW1mN2xZMW5aX2NDMmlHTGh5VkloZFJIOE9qdG5hSjVZQTA1X0dRMFZqbkhpZTR5UVF1OFYwbUc3MGR3azRhU2gwSFVSVWV5c3kw?oc=5",
           "summary": ""
         },
         {
-          "date": "2026.11.25",
-          "title": "WebBeds Unveils Provisions for Spanish Tax Inquiry",
-          "source": "Morningstar",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTlBmdWl1aEQ0U0cxamZ6Q1BLVzVKTUt5WEQ2R0VoT0l3TjdwRkh0R1hkcm9leEJiRHRZZzJOSWpJOXdxQ1BlcnVjWHhNVWZydThSekNHTTc1RFJYb2ZWT25NVUlQZTFYMi1BQjg3X01CTzZBZHFkaDVfNkN6QjFzTmNFNU0xRV9ydEJPLWpBdDN3UW8yaEsxVkp2UDZ0QlB4dEtXOQ?oc=5",
+          "date": "2026.12.01",
+          "title": "WebBeds appoints SVP contracting for Europe",
+          "source": "Serviced Apartment News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUVtTzZVOUstRGx6V2lSdWVCTmZrYTE3Q2RFVkxNS0tmeEotV2dISGs3NHJjb2xmb29jVlYyZzNEUHpKWVpxcTUyOElWSmcwd0hhT0loMHVKcDZ1ME1VWml2ZWRJUFdtR182T0RPQjJzRTBMZC1PMXBieGM5cnNndXdVVFZWM3RIN0tkTEdQeEV6QWM?oc=5",
+          "summary": ""
+        },
+        {
+          "date": "2026.12.02",
+          "title": "WebBeds Group (ASX:WEB): How Currency Translation and Tax Provisions Shaped the Half-Year Result",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVndJMmNnVDBYSTFEVEo5enplQ3Nhb0J4djVQNFIyOTBUSVNWUW5vNXI2SDJWUkd6azBTY1pseDVuYXF0MHphWThtako2Nl9ZV2g5X2VWRlE1aFhnenFYZGVvS1VBRjBISEFXT0xmWkNTa2Nta2N3eTVPWlRUZHFHX1FnU0tGZkdrWWVHMU9RV1JKWXgyMkNDSmJkR1E4TERPSjZNTWpTdEZvMmsydjVodG5zdmdoTDVqYU5TOTEzYkllSTFBekE?oc=5",
           "summary": ""
         }
       ]
@@ -107,6 +107,13 @@
       "usd_market_cap": null,
       "news": [
         {
+          "date": "2026.12.02",
+          "title": "TBO Tek Limited (TBOTEK.BO) Seasonal returns chart",
+          "source": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IMlJXNDVad1dRREllR3JJeDZrc2lzeEZ6ZWZVYUVVeFM0WUhrSC01NFQ5ZjMtaXM3N0NxNncwYmJib1VSM2M0SHlpcFc3VmJMR09lOElwakZ5SkM1RXlDenFlOWEyWFg2?oc=5",
+          "summary": ""
+        },
+        {
           "date": "2026.08.18",
           "title": "TBO Tek Number of Employees 2026 | Employee Count & Headcount Data",
           "source": "Revelio Labs",
@@ -114,24 +121,17 @@
           "summary": ""
         },
         {
-          "date": "2026.11.23",
-          "title": "TBO TEK Says Vikas Jain Resigns As CFO",
+          "date": "2026.11.18",
+          "title": "Buy TBO Tek; target of Rs 1912: Motilal Oswal",
           "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY3dwRmlSOVhHWnlYUEYtUGl1MlVESHJHZUkwLXBDc0JCT0hpQUs1MHdhUklkQWQ5azhUNC1zOWRLanQzWWM3WmtJQ3ZmZ0FTbmJWVFRUNkxDNk14Q2x3SFNZaTlzT2tnRUlnUDAwelJPZ282N2RkeE9hYnlDczNsdjhweHYyX08xaXNFVkJtNktaWjBVSGItUmV5bm54WVhJRUE5bzBwSGRtQ1VE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcmRBdGJFMkdibFc4MmlCeTdLUDVwOVhDR3dZdlR1Ujl6ODVxNWx2M0tWemZVMlFxNDNONVBDalFLUjF3d1B1cXdfX0dXeW1yMXpMYnlTQ09SWFNnUG5kSm5Dck9ycmhPWk9WMHpxWXpQeGhSY0FoVWd0UWJNbFI3UEtlbWJlVHVua0ZkWTNkeFlnWEdoS3ZKQVNlanJRYW9LaUsxZWc0SzVRUQ?oc=5",
           "summary": ""
         },
         {
-          "date": "2026.07.29",
-          "title": "TBO Tek Q1: Profit Surges 32% YoY To ₹83.3 Cr",
-          "source": "Inc42",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX1JVQzNLUGhIc3hkUDJpa2p6Qm5kWUlwcmZ6ZFNNSEF6LU5oQXVpXzg2b2ltaEVtb1ZWdXhuZDJaNVVkSVFaeW10aVBtRURYRm1BcmxPNEZhbVNBSm9ld2YyS21TN2F2MVpYbnA3R0NTOTV1MUFaaVlKeV9NSnBKaA?oc=5",
-          "summary": ""
-        },
-        {
-          "date": "2026.05.28",
-          "title": "TBO Tek reports ₹10,079 Crore GTV in Q4 FY26; revenue surges 83 per cent YoY, Adjusted EBITDA at ₹111 Crore",
-          "source": "Travel Trade Journal",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYWNQZU9uN25yLWM1VGtzdU5FZ2l0dnBzS0pCalZ6V0dwSUdacTdpSGV3NF9kWTJZV2x6YmtpblEtU2ZGclJGdjVBOUpDNzYwTFJrTWpRQkMxMlZfVVBqRG5WdVl5QTNpUWlRRDJPUWhFM1N3Mk02MGEzNHpScnhvank4cDZhbzJsOFpWbXJJMnZNUWRncEdFWkh5cXlIT1pDRzlldGpJMjdrcVU0b0FBZWdkZVMtQ3NPVmVQVlBsT0xpb2NSc3B6em5yMG1Yd2Q5X0V5Rl8xT0htckRBSmExUDQ5OEhDRzg?oc=5",
+          "date": "2026.11.28",
+          "title": "TBO Tek Q2FY27: Adj EBITDA up 47%, mgmt targets CC growth in Q3",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSE90WUpFNGNfSnMzZjRTUjBsckZrWWhLaVBXaS1sMURXaWxaWnVic2toY3RFbnVMOGlUcXVCMEF1YVhPZ0JmOGZqd3lkWHZfSHNhZ1hZUmMtR0VuSVpTVnFqVDh0V0s1SVNZS2wzakRqa3lxYm8tY3JaU21tT0FTR1hJWlFaVVF1UmUtbFUzZE9KR3RJenZRb1ZNTzE4TTNfYmhYQ0lUNFBFZFk?oc=5",
           "summary": ""
         }
       ]
@@ -172,10 +172,10 @@
       "usd_market_cap": null,
       "news": [
         {
-          "date": "2026.12.01",
+          "date": "2026.12.02",
           "title": "HBX Group and Tourism Economics forecast 8% growth in international travel in 2027",
-          "source": "Hospitality Net",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelBSMHVEWm9JSzltVENYaWNVY2NkZEIyS0xhb1ZtZklXUHN3RzZnSXhCazdvN01WMWtvbUJhdUNKdUhuaXNOSzBFbUF2Y09fX1hfa1U3dkhmV0wxV0Q0empWVzB0LTA1TzcxQkxMVFdVbUlYdEZoUlhIREJzWmVHT2hTMy1NZmd6NktRUkFsd1UzT0FmRkpsNDdpcEJRVllpaEtLcG5PODN5WGNqbF9zVkEtR3J1YmhsMm0ydjVubTJhYW8?oc=5",
+          "source": "Breaking Travel News",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQazRSYjdwUlFHbG9JemlfU3dfWGhIcnFJRE53d2I4T3UySUw0VnFZUkVTbzZtTUJiUVZldWtpXzNwQVhvVDFObERXUktONDE4XzE4aFRNczB0alhGcjBoMXhOQlNuYUlnbVowdjE5TTZqTnpIeWNPRFBjYXdaSjR2NWlTbjY2bkdRUEhwanhNLWZLeG1mTlU5VS1oaHR4S3Jxd3c2T0tDNE5QM09NLUh0R0xuajFsT1lqTncyLTN5VnB1QQ?oc=5",
           "summary": ""
         },
         {
@@ -186,17 +186,17 @@
           "summary": ""
         },
         {
-          "date": "2026.12.01",
-          "title": "HBX Group expects international tourism to rebound by 8% in 2027",
-          "source": "Demócrata",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkdFaHNVRjRtb2ZKNy05SzR2RzdlYTNFekhYRFU4VVVOYm92M2h4dlNyTzdvUU02cGJtbXBaOHZmUTk3Z0d6aFlka0ZDT2ZhMDRsYVZSbDdjZ0lkRTU0cjJwOWtjdExYSDUxOC1lOHZWYUwwWWtTd3dPQ0J6TExiOXdDSndTY1IxdW1LQ3JvX0NwUXBfNkFCa3p2OEJ0Z2N3TEHSAacBQVVfeXFMT00xNFRKa0FFbFpTc1h0MnJHVHJuVWhMOFdsX1dXeGNpVS1TeWZCN2MxLVluOVJxNzNvYS1OY2FmZnpLNVBKMmNELWJudWRfZUpiSHpnNUlnek9zcEJnZjhkTWNFS0dCLVFfZUd0Q3ROWXlSQnZudG1jQnphWGZ1VVZvenA3NUFVVjBEZFdNaDZaaVhZT19SNHpPZEM0NE8zUXljTl91OEE?oc=5",
+          "date": "2026.12.02",
+          "title": "HBX Reports Share Purchases Under Buyback Programme",
+          "source": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaW1nVXZkS1VpcEc1TnRKUC11alU2MzJ2UGxKUXA3ZlpuaDdjWS1aY2xPTjZmaDdobTl0dEE3MlhNM1I4VnQzdGx3WXBaR0xUcnE0Ml9oSHBaUS03SklCbGhmTzVmWFBnX29uYlJTTERscGQzc1hHN1RzNGs1ajc4czRSZ3lvSzBUTDh2SWpEekRlTTI3Z1o3aVljSHZFVUFHYXFMWDdsbVZ5U1EtNnFzcS1xdTY1S3JkLWRrbURsSmVycEhkVUhIbjBhR3I?oc=5",
           "summary": ""
         },
         {
-          "date": "2026.11.25",
-          "title": "HBX GROUP ANNOUNCES FULL YEAR 2026 FINANCIAL RESULTS",
-          "source": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaWplQjRndnVmSjJmdzBPMW1NcXZxVmVoYUFZYmJSdlZBMWN2ZWx4bllpRmxNY3VrLUtSckxrLWs4MDhMWUswd2FCS2xIUXB5Yk53UnZyTXZmdXpHT0t6d1hlWHA1WjdYWkF6M1NPRTd2S0tyeGszcFp4OVVqbDc4OC1oRFhPZXhZNlBBUWxPYnNOek9SemxIRzJtLUlIU3RaMV9XQ1B2RzQ2dVZ0?oc=5",
+          "date": "2026.12.01",
+          "title": "HBX Group predicts global travel growth will quadruple in 2027",
+          "source": "travelweekly.com.au",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2VEX2xMbVJCUFZ0S2x4SEdCRHp0bnlSb0poYW55aU45c2Z4M20zNHhlRTZsMnBpSVRlWnYtRVFFQ0dweVZjOGRHd1o5ZkxoSkU4OG56UVhObXpFdUV0LW5vUHRPZ3ZBdjlnLW5VLWxSZ1FDNENtazRKNGZuQ0g1RGFUc0VYNlNMcncyNDJmeXlrNnpsNlE?oc=5",
           "summary": ""
         }
       ]
