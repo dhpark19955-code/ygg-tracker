@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-03T22:02:56+00:00",
+  "generated_at_utc": "2026-12-04T11:30:00+00:00",
   "fx_to_usd": {
     "AUD": 0.65,
     "INR": 0.012,
@@ -42,6 +42,13 @@
       "usd_market_cap": null,
       "news": [
         {
+          "date": "2026.12.01",
+          "title": "Silvia Ramenzoni has been appointed as SVP Contracting for Europe at WebBeds",
+          "source": "Hospitality Net",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CQng1YVBCWEx1VjRBRGEwU3hEUVBlUVR3cjJuQ3BqR3V3MEVwTW1mN2xZMW5aX2NDMmlHTGh5VkloZFJIOE9qdG5hSjVZQTA1X0dRMFZqbkhpZTR5UVF1OFYwbUc3MGR3azRhU2gwSFVSVWV5c3kw?oc=5",
+          "summary": ""
+        },
+        {
           "date": "2026.11.20",
           "title": "What WebBeds Group Holders Got Wrong Before The Slide",
           "source": "Yahoo Finance",
@@ -49,24 +56,17 @@
           "summary": ""
         },
         {
-          "date": "2026.11.25",
-          "title": "WebBeds Unveils Provisions for Spanish Tax Inquiry",
-          "source": "Morningstar",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTlBmdWl1aEQ0U0cxamZ6Q1BLVzVKTUt5WEQ2R0VoT0l3TjdwRkh0R1hkcm9leEJiRHRZZzJOSWpJOXdxQ1BlcnVjWHhNVWZydThSekNHTTc1RFJYb2ZWT25NVUlQZTFYMi1BQjg3X01CTzZBZHFkaDVfNkN6QjFzTmNFNU0xRV9ydEJPLWpBdDN3UW8yaEsxVkp2UDZ0QlB4dEtXOQ?oc=5",
+          "date": "2026.12.01",
+          "title": "WebBeds appoints SVP contracting for Europe",
+          "source": "Serviced Apartment News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUVtTzZVOUstRGx6V2lSdWVCTmZrYTE3Q2RFVkxNS0tmeEotV2dISGs3NHJjb2xmb29jVlYyZzNEUHpKWVpxcTUyOElWSmcwd0hhT0loMHVKcDZ1ME1VWml2ZWRJUFdtR182T0RPQjJzRTBMZC1PMXBieGM5cnNndXdVVFZWM3RIN0tkTEdQeEV6QWM?oc=5",
           "summary": ""
         },
         {
-          "date": "2026.06.02",
-          "title": "Web Travel Group acquires hotel rebooking platform Pruvo",
-          "source": "PhocusWire",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSzhqUzVfWlNGRmNNemlzQzZzSW5UanNISkxJTHJBRmh6U29HLTlFRURzY1BORkNSNVUtQVFqdm9vOFdELUpCbmgtLXkwREtzbFIxUjJXSml5MkIyM3lqZTBMVVZRU1NHVEsxTWVqNmdCa3NCOTM4UFNQXzdSYjA4bGxmc1hGSDhnYmIw?oc=5",
-          "summary": ""
-        },
-        {
-          "date": "2026.07.28",
-          "title": "WebBeds Group Number of Employees 2026 | Employee Count & Headcount Data",
-          "source": "Revelio Labs",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TM0t1dXBTdkd5N01nR3hVaXdIMEsyakFvQVYwZ3lEUmdBa0x1MW5yT0VkcWpfMG1Nd1Nlbl91ak1hQ2w2bGsxS3VaZklwZjJoZlZ4UF9VMzNaeU1sWW9qU2tvbzdnTnpsV0tSZm1lTTBodw?oc=5",
+          "date": "2026.11.29",
+          "title": "Webbeds Group Limited (WEB/AUD) Stock Price Prediction for 2026, 2030-2040",
+          "source": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92dlk5SnBBRE91OFM0WENWaGF6LWxneHNmcUtkbFBmdlduOXBRZlhNanh0ZWdHU3dubkRMdWlsRVI2eGNPMTlWU0lXS0dCM1NNTUdGLTZlWkFJT19NajNwNVFvRQ?oc=5",
           "summary": ""
         }
       ]
@@ -107,13 +107,6 @@
       "usd_market_cap": null,
       "news": [
         {
-          "date": "2026.12.02",
-          "title": "TBO Tek Limited (TBOTEK.BO) Seasonal returns chart",
-          "source": "Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IMlJXNDVad1dRREllR3JJeDZrc2lzeEZ6ZWZVYUVVeFM0WUhrSC01NFQ5ZjMtaXM3N0NxNncwYmJib1VSM2M0SHlpcFc3VmJMR09lOElwakZ5SkM1RXlDenFlOWEyWFg2?oc=5",
-          "summary": ""
-        },
-        {
           "date": "2026.08.18",
           "title": "TBO Tek Number of Employees 2026 | Employee Count & Headcount Data",
           "source": "Revelio Labs",
@@ -121,17 +114,24 @@
           "summary": ""
         },
         {
-          "date": "2026.11.18",
-          "title": "Buy TBO Tek; target of Rs 1912: Motilal Oswal",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcmRBdGJFMkdibFc4MmlCeTdLUDVwOVhDR3dZdlR1Ujl6ODVxNWx2M0tWemZVMlFxNDNONVBDalFLUjF3d1B1cXdfX0dXeW1yMXpMYnlTQ09SWFNnUG5kSm5Dck9ycmhPWk9WMHpxWXpQeGhSY0FoVWd0UWJNbFI3UEtlbWJlVHVua0ZkWTNkeFlnWEdoS3ZKQVNlanJRYW9LaUsxZWc0SzVRUQ?oc=5",
+          "date": "2026.11.05",
+          "title": "TBO Tek reports INR 76 crore Q2 profit, revenue grows 53%",
+          "source": "ET TravelWorld",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ210WTFtdzBIcjJ1anNKVnN6VkNId0hsQjdmaVFnT3hkUVVtRld2Q2tqWnM0REZScU1MazhPalRmc01wekloekxzbWQxaElNWlNlMTlEaHU3VUE3OHZ5aVMwYWNKTnNnczZDa2tibUxsdkdPU1NzRHh6c3p3YlBXSl92SlE4ZTZXVEpBd3JPVjdMZkJkTUxXc0NQTUdKbS1BT0lra3U4QnlXUmtIXzZnSVNWUHRwS2w4bVlJY2RXeUs5QUUzRnBfNjVSRXJUZnVpVldPQWNPRGZ5YjFUR3dhdNIB5gFBVV95cUxOTjhuaXctRl9aemN1bTQtX2RwTW96QnNkSVpsejBNNzhENmxpd3NtQTZ1WUJYZXJFckVyMGFJa0dQSGRMTTVjeWlyN0RaQ0x1QkNfTjUtRXVNZTZ1VG1oV0pka3lTSDNCSU5OVVFvbDVZV2wtYm1LUERQWUowb1NsV2xrS3dsMG1fSXVrRE1lNGZ3UW00Sm1CVkZsUFZJVDlJYWZWQ3hoWHg3bFdtdUUtdGJpWm5RbGtVU0Z5LUgzbmxjalduSkpnT3FaR3ZGOEU5UWhibGtISi11OVJfUDBWWFdNNlY3QQ?oc=5",
           "summary": ""
         },
         {
-          "date": "2026.11.28",
-          "title": "TBO Tek Q2FY27: Adj EBITDA up 47%, mgmt targets CC growth in Q3",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSE90WUpFNGNfSnMzZjRTUjBsckZrWWhLaVBXaS1sMURXaWxaWnVic2toY3RFbnVMOGlUcXVCMEF1YVhPZ0JmOGZqd3lkWHZfSHNhZ1hZUmMtR0VuSVpTVnFqVDh0V0s1SVNZS2wzakRqa3lxYm8tY3JaU21tT0FTR1hJWlFaVVF1UmUtbFUzZE9KR3RJenZRb1ZNTzE4TTNfYmhYQ0lUNFBFZFk?oc=5",
+          "date": "2026.11.19",
+          "title": "TBO Tek (NSEI:TBOTEK) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFpORDVPYXJEbUZtQ053Nk93U1QwNUxBT3ZXc1d4bDF6eGtDR3NtTmEzR0lRcGJuZDJwVHhnTHpLRUVUZlhzdmJWT3d6QU4wLTIzYVFFV3NVM0ZFWWhwREpxZjlYNE1jdEdSNlh1eVZPZWh2Vjl1VUdQd0lfLWJzdFVOaWMyRkt0SGc?oc=5",
+          "summary": ""
+        },
+        {
+          "date": "2026.02.11",
+          "title": "TBO Tek Q3: Profit Increases 7% YoY To ₹54 Cr",
+          "source": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObXlEZDExeEhSLUt3QmU1aWZLQ1pNU3dMWnYwSnRTOFRpc3hGNVZfaFZ3TjRlNE04N1RhajlwYllRT19xc2FBWHhEWm1XN01rb0d4TFhfcUFqc3JCZTZzbXd6YU5ZdEdBc0VmaUg4RVA0NVhkVVpWSUU2bkNVelRjTw?oc=5",
           "summary": ""
         }
       ]
@@ -186,17 +186,17 @@
           "summary": ""
         },
         {
-          "date": "2026.12.01",
-          "title": "HBX Group predicts global travel growth will quadruple in 2027",
-          "source": "travelweekly.com.au",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2VEX2xMbVJCUFZ0S2x4SEdCRHp0bnlSb0poYW55aU45c2Z4M20zNHhlRTZsMnBpSVRlWnYtRVFFQ0dweVZjOGRHd1o5ZkxoSkU4OG56UVhObXpFdUV0LW5vUHRPZ3ZBdjlnLW5VLWxSZ1FDNENtazRKNGZuQ0g1RGFUc0VYNlNMcncyNDJmeXlrNnpsNlE?oc=5",
+          "date": "2026.12.02",
+          "title": "HBX Reports Share Purchases Under Buyback Programme",
+          "source": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaW1nVXZkS1VpcEc1TnRKUC11alU2MzJ2UGxKUXA3ZlpuaDdjWS1aY2xPTjZmaDdobTl0dEE3MlhNM1I4VnQzdGx3WXBaR0xUcnE0Ml9oSHBaUS03SklCbGhmTzVmWFBnX29uYlJTTERscGQzc1hHN1RzNGs1ajc4czRSZ3lvSzBUTDh2SWpEekRlTTI3Z1o3aVljSHZFVUFHYXFMWDdsbVZ5U1EtNnFzcS1xdTY1S3JkLWRrbURsSmVycEhkVUhIbjBhR3I?oc=5",
           "summary": ""
         },
         {
-          "date": "2026.11.06",
-          "title": "HBX GROUP APPOINTS CARLOS MUÑOZ AS CHIEF EXECUTIVE OFFICER",
-          "source": "Morningstar",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM19VTGhCQXVhWTdHLWU4bEdWaEg4alNvYkV2bkFmUU1US194RGJYQ1ZpUFAyaVJrRTUzRFpjd0JRaUcwMnJkeUxUeFp5dTJQMk52LWw2bWc2VWJGeHV0dXBXeU1BdndzYXN5OUt4N3dkSXZiczlyMzJ3VFc2U2ZOODRnTkJsajlzZzViaEtPMDlYN1dnMFQxQnpZa0pJRXVwY1hfSzNfVGJvQ1d6RzZQMzA0NzVMbkJtc1E?oc=5",
+          "date": "2026.11.25",
+          "title": "HBX Group International plc (HBX) Announces FY2026 Results; Figures Not Included",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM25QSHR1T1hhRjdSMWZ2OGNCbC1CdXIyYnA4Z2x4NWV2NGgyRlNHNDJKUEJ2ei1kd2ZPcW5XU0lpcFRKQkdBX1JIS1Q3THhsRGp4U2NDc0d4S1NPNm9LOU53THptdHBKeDVncEhIajJPNVJtMzZpREdzdEpBSjBFQk1ZTmNjQ2wwakhlakpZTWY0TUdFZDZUY2hIX0l2YlVxb21jRTNEdTYwTXVZSHBMd3dMMWI2d05GZnNhdVhIRjJZWlBUQ09DaVZ0ZElVZGZGdHU3YkhR?oc=5",
           "summary": ""
         }
       ]
