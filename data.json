@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T03:47:23+00:00",
+  "generated_at_utc": "2026-12-07T04:08:16+00:00",
   "fx_to_usd": {
     "AUD": 0.65,
     "INR": 0.012,
@@ -42,13 +42,6 @@
       "usd_market_cap": null,
       "news": [
         {
-          "date": "2026.12.01",
-          "title": "Silvia Ramenzoni has been appointed as SVP Contracting for Europe at WebBeds",
-          "source": "Hospitality Net",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CQng1YVBCWEx1VjRBRGEwU3hEUVBlUVR3cjJuQ3BqR3V3MEVwTW1mN2xZMW5aX2NDMmlHTGh5VkloZFJIOE9qdG5hSjVZQTA1X0dRMFZqbkhpZTR5UVF1OFYwbUc3MGR3azRhU2gwSFVSVWV5c3kw?oc=5",
-          "summary": ""
-        },
-        {
           "date": "2026.11.20",
           "title": "What WebBeds Group Holders Got Wrong Before The Slide",
           "source": "Yahoo Finance",
@@ -67,6 +60,13 @@
           "title": "WebBeds Group H1 2027 Earnings Call Is Live",
           "source": "TradingView",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYlJNMzBIZUNIaWlSTkxHVTFUcUdhQVcxUEo4enJ2bHpua1EyeE1MUFVvZzEtZWVGQU5ubF9pTXh3X3dzWm5mS0gxd294V2hoam83UktHMXVKX3lVaERjLXBmeElVYW5LbGM2d2g5XzdLeWlObUllTGhma3RBLXRraEtjZVlYQlhuVHBaenB0Ym5oSVBGbW1hTmRaZHVPRFJ3MEdONGFZd3pva2FFRXVyaHdB?oc=5",
+          "summary": ""
+        },
+        {
+          "date": "2026.12.04",
+          "title": "WebBeds Group (ASX:WEB): How Has the Spanish Tax Provision Changed Its Half-Year Result?",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPazJtM1JKeGw2WEdGbjh1V3ZaaFdlbk5JSFJlMzc0U18zdTB3U1JjdkFnYmJuYy03emg5TGZtamF1dnlCbDZFVWxVSmFhLVZXZzA4RzQ3c0tlQXlqYVAxbFcwNVV5YXdTUFk5OGFTT2hQdC14U00wa1pjdkZZMnhSTVdibEVSM2xIR3I1NmN5TFA5ajZPNTV6ZDhHcDVKclZZRjlUM0RlOWhRaXg0Z2JMN0dyRmZKeGw2X3c?oc=5",
           "summary": ""
         }
       ]
@@ -107,13 +107,6 @@
       "usd_market_cap": null,
       "news": [
         {
-          "date": "2026.12.02",
-          "title": "TBO Tek Limited (TBOTEK.BO) Seasonal returns chart",
-          "source": "Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IMlJXNDVad1dRREllR3JJeDZrc2lzeEZ6ZWZVYUVVeFM0WUhrSC01NFQ5ZjMtaXM3N0NxNncwYmJib1VSM2M0SHlpcFc3VmJMR09lOElwakZ5SkM1RXlDenFlOWEyWFg2?oc=5",
-          "summary": ""
-        },
-        {
           "date": "2026.08.18",
           "title": "TBO Tek Number of Employees 2026 | Employee Count & Headcount Data",
           "source": "Revelio Labs",
@@ -132,6 +125,13 @@
           "title": "Early Backer Augusta TBO Sells 2.04% Stake In TBO Tek",
           "source": "Inc42",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmtnaDBUTkdNd0p2QnhIOHlHUlNoUlZwd2ZldnMyTWlQWThOWER4Q0FmV0p2bzgxTFdiYjMzaVliYWZJMUVBRHoya2xKUnNYSHo0MmFTWHRlcXoweG9IQ1kwTG1raE1tQTc0WEJpd2tYMXM4ZTBIS2xlR0lTdVA1MWNB?oc=5",
+          "summary": ""
+        },
+        {
+          "date": "2026.11.24",
+          "title": "TBO Tek to host UBS institutional investor conference call on November 24",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVDJNOEJZOHBZMllwMUR2UUk2RUhma3NtVHpGSVFnaEZLazFCRTAtZU9yVTd4V0pJNkU0dm5Id1B6bDRTZ3lKRXhqM09ZY2FCNUFfb3dZajFGWXpQMTh1emtwLW5SYVU1bVlxOGtKUVFvdUlZRnJQTmMtcXVweTFmdUZmai1UNHU5TzdaXzk2dlVyTnhmbHFiaE1aWjB6WUNMLWI3aVpFRDdINGJPX05FSE1LdDdQV3NLcHlTVmplYWpWdw?oc=5",
           "summary": ""
         }
       ]
