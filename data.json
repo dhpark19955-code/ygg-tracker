@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T11:58:58+00:00",
+  "generated_at_utc": "2026-12-12T12:15:43+00:00",
   "fx_to_usd": {
     "AUD": 0.65,
     "INR": 0.012,
@@ -42,6 +42,20 @@
       "usd_market_cap": null,
       "news": [
         {
+          "date": "2026.12.07",
+          "title": "Caught Out By WebBeds Group's Fall? Here's What Bears Saw",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWhoYTZ5cGtvWWtsNkU4a1l1QzNCa0RqTkJKOXR4bl9JR1REV2R5YmptNUhoRWplRkFkeWtTamM1RHpPaWxWN1lGNU9lX0s2bW5HYW1yME9IeGNFdHFaSzhJUjVNN2pwc215R1hnWjdFb0ZPSzk5UVlkcWNGODEteWFaZGNTMVlUZ1lneDMtQW1sYkY1N2ljaUFNWWVpUQ?oc=5",
+          "summary": ""
+        },
+        {
+          "date": "2026.12.12",
+          "title": "State Street Discloses 4.99% Voting Power in WebBeds Group",
+          "source": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMTJLdnRsV1JKQjU3Vm83cUJxdXBOQXN2S1FFQ3VCMjdnZFZmNGJ4OGNmdjdSMjFIOUdsSlZCU3F5ekZZWUkxOEdkc0x5Ym1vZEJHQmJLTlRnVDlOQjRCYVZYYmNIanZLcmhjR3FFZGpiRXJxcmQ5VExPZ244QUxrQWVkRHNlYlpoX0lVdEYyQ1pwNC14dGFPbHJib0lCeEwzUFJ1MVdiWE04V0JhcXdfNV9CSjdKVUxLMWZOWjhaYXdoaXRhczM2REZaQUJvRFdqeHZkRlVSc25tNzBUbFhfeU9Qc2xYSFRibGJV?oc=5",
+          "summary": ""
+        },
+        {
           "date": "2026.12.09",
           "title": "Slater & Gordon Secures 35% Costs Order In WebBeds Suit",
           "source": "Law360",
@@ -49,24 +63,10 @@
           "summary": ""
         },
         {
-          "date": "2026.11.20",
-          "title": "What WebBeds Group Holders Got Wrong Before The Slide",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZV82alZ1U0poQ1ZjcTAyQXIyZWtMNTRKVDVlelplbEJpUzZ5Y1ZCcWF4RnhQeDlCU3c1RXZIR2FhT3RZcWN6em1TWjkycW5fTlRnZ1Y0TXU5TldEY3Y5ZGJ0R21LNTQtaWdMTnJpNy1ucUZ0bkhpaWJmM1dBX3kzeWVwU1JjX0VaWTZna1ZXazE0elhGdmRTWmNjWWw?oc=5",
-          "summary": ""
-        },
-        {
           "date": "2026.11.25",
           "title": "Why is WebBeds stock plunging today?",
           "source": "Investing.com",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQU82d0pMTENLWk5pVmsxNG1LWDh4WmlaYmFvUTBjenFhd1o0eU5jcEtVSHBlVmZwOXoweWVfOWZpaFgyRzVOUWpxVFRJT3ZHMGZpUWdEbW41STZrSWxyempTLWE2djYzYlNUcnh6S0NtZGhhOGFaSlNQV1NBUzMtcnZISDhJMllVUTFUMzlvMTNaNUtMUEF4QnA5Y0tzZw?oc=5",
-          "summary": ""
-        },
-        {
-          "date": "2026.12.07",
-          "title": "WebBeds Group Discloses Roger Sharp Share Acquisition",
-          "source": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOXQtQVRCS2hZQ3NiRzMzc3VMR2tnb25RTFJCT3Q5X2JNa0pxbmtJeU1HTWU0U1Q5Mkk4cTlLWXJGc1V2ZERreEtqVzhlQXFxT3ZrVE1QYnhkRjVPeEUteTZMMDNZM2M3WF9mZ0tWT2J6R2VCWGw5UExVd1NxZ0l0aTd5MnozTmlBcko3bHhtTFE3SjZwTVlaYmxtTWRhTTZ0RUVkcHdIZG0?oc=5",
           "summary": ""
         }
       ]
@@ -179,24 +179,24 @@
           "summary": ""
         },
         {
+          "date": "2026.12.11",
+          "title": "HBX Group exceeds sustainability targets and launches ESG strategy through 2028",
+          "source": "Travel Daily News International",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbEo1Wk96c1MwaTZGbUdJUUZkTzUxM3V6QjVpc09ZWW5ZR05wUFhGbi1FQkpsT00xX1NlTzRlYTVlSmE3aHA3cWtPdHIyRUh5UlVZbXNZLTZUR2R0UUpOdGhySE44MHB6YWI2aWFwd21aa2RBMDJRRlFOOEczakN6T1RlWVpWSXJ4MlJlSVRFRV9Lbjk4dmktZG1tUUtDbFRpZ2hQazdleE5QZzZBakk2aW52NHpLTjc2dTVj?oc=5",
+          "summary": ""
+        },
+        {
+          "date": "2026.12.11",
+          "title": "Tranche Update on HBX Group International plc's Equity Buyback Plan announced on February 13, 2026.",
+          "source": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQWt5MFFyOXo0NjJLeTlDTV82Q294VFZYcHpDaWdyb2ZIS1RkcGRMWHNKaXVGZmZ6eEd3OTdZOUZjR21pNlVjdTB6dXJPX1BqR19TWnh6dzBBMFNZUTIyengzSTZ1RG50N1p2cDBfTjBuSWpUcXAwc1R5UGtFbzRmTXlmcWlXNUxVQzVyZjZjNHRqRU5HU2VRWFFVREZTMjh4SGpwRGVVZTBTeXU3YUVwQnZHMG9Kc1lSQnNCUEYwS2VkZUNJMjN4NldBU3QwakxuU25iQVlxZUxUNkhRYzYycXI1ZHk?oc=5",
+          "summary": ""
+        },
+        {
           "date": "2026.12.01",
           "title": "HBX Group and Tourism Economics forecast 8% growth in international travel in 2027",
           "source": "Hospitality Net",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelBSMHVEWm9JSzltVENYaWNVY2NkZEIyS0xhb1ZtZklXUHN3RzZnSXhCazdvN01WMWtvbUJhdUNKdUhuaXNOSzBFbUF2Y09fX1hfa1U3dkhmV0wxV0Q0empWVzB0LTA1TzcxQkxMVFdVbUlYdEZoUlhIREJzWmVHT2hTMy1NZmd6NktRUkFsd1UzT0FmRkpsNDdpcEJRVllpaEtLcG5PODN5WGNqbF9zVkEtR3J1YmhsMm0ydjVubTJhYW8?oc=5",
-          "summary": ""
-        },
-        {
-          "date": "2026.11.06",
-          "title": "HBX GROUP APPOINTS CARLOS MUÑOZ AS CHIEF EXECUTIVE OFFICER",
-          "source": "Morningstar",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM19VTGhCQXVhWTdHLWU4bEdWaEg4alNvYkV2bkFmUU1US194RGJYQ1ZpUFAyaVJrRTUzRFpjd0JRaUcwMnJkeUxUeFp5dTJQMk52LWw2bWc2VWJGeHV0dXBXeU1BdndzYXN5OUt4N3dkSXZiczlyMzJ3VFc2U2ZOODRnTkJsajlzZzViaEtPMDlYN1dnMFQxQnpZa0pJRXVwY1hfSzNfVGJvQ1d6RzZQMzA0NzVMbkJtc1E?oc=5",
-          "summary": ""
-        },
-        {
-          "date": "2026.08.28",
-          "title": "What Hotelbeds’ Shrinking Margins Mean for Hotel Distribution",
-          "source": "Skift",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT3ZCd3RTd1ZPcW1aN3ZnOFRDZXlqN3I5LXY0UHR1ekJSVzRTYTY5NkE0YzhqZ3d4YnM3MEQ3YlpqYm5Ia2UzVlRoZVFDdnpUb2VNenNBeHVhN01mamwtTVBqUTlMVUt2WTU1TEpMSnFnVlo0N1Y3dUE1TjJBVkZqVmZXWkh6UHBVY0k5N1RoSUI1RFFf?oc=5",
           "summary": ""
         }
       ]
