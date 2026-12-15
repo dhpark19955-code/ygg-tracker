@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T10:37:01+00:00",
+  "generated_at_utc": "2026-12-15T16:36:55+00:00",
   "fx_to_usd": {
     "AUD": 0.65,
     "INR": 0.012,
@@ -42,13 +42,6 @@
       "usd_market_cap": null,
       "news": [
         {
-          "date": "2026.12.14",
-          "title": "WebBeds Group Reports Change in Director’s Interests",
-          "source": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWlNBT1hzTU0takVLNF8zV3QxdHBiOFVzaDU0WXFkczljWWNzTTBhSTdXNm9oZTJRbWlIdEU1ZGJhMFAwdV94WTRxQVpFT0R0bEdKWXd5dUNJRVd5Q1pjQ3VLZUxPeV9CTFhRMzFZdGJsaHY4M21vM3BRb2dZNG5TZnBNX0d5MEFBaV9lNkFRNlhUSXBVUEJUT2pOd1l6WUtvTHpHRVpB?oc=5",
-          "summary": ""
-        },
-        {
           "date": "2026.12.11",
           "title": "WebBeds Group Ltd Stock | Price | Dividend | News (911549, AU000000WEB7)",
           "source": "extraETF",
@@ -56,17 +49,24 @@
           "summary": ""
         },
         {
-          "date": "2026.12.14",
-          "title": "WebBeds Group (ASX:WEB): How Has the Spanish Tax Provision Affected Half-Year Earnings?",
+          "date": "2026.12.15",
+          "title": "WebBeds Group (ASX:WEB): Spanish Tax Exposure Complicates the Half-Year Earnings Picture",
           "source": "Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSHZwMW9LTlZzQnN1OEpad2FtOV90N1RYQnJOZ1M2SnZGYkI0R0FlMmFZRlNNcHM5OExuY0dNakExYWt3OF9SYWFGeXVmVTU3UGU1ZHphN05pcUtTcXRyN0pEd2lQZVRtWFdYdWZFZk9scGQzMUJIem9uM1YxUHpEaS1RdUw5RGxsdDJKdDVkaE1nQnJUTlFhUVRGRFc3ZF82U1Y1RlM0MGZYaXE5ZUNwamZLM3VjV19o?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQW5UdFRGZ2JHQVhlQ3pvMk5BSlNvbEI2bHpVYWxNeXpob25tT0VjeFZxaUh2N2tLQldORlItZzVNOXN1RFRfb2M2YmZ3di1aU1VMekdhQ1J5Z0ZXd2oxc2ZheWRLZ25BN2hQODdTZTlIU3o2LTI4T2dSMEJwcXN1Y2Mxak5ZYjJjQjk0MzRKdTlkVi1kZ21rZ0JweXlaVlRfZGRZZkhwdUQzNGFkMXpOQV9pQ1VhT2FYMEV3?oc=5",
           "summary": ""
         },
         {
-          "date": "2026.11.05",
-          "title": "WebBeds Group (ASX:WEB) Shares May Look Fully Priced On Earnings",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSEUtejNacVd6eXhUa2hFLTI5RzhoZEdhRjFaS214OGp2NXFjTTVManVmd2Q5eWNFajE5TVVTLWVmdl83ZXZTemh3TEpCZ1UyTVJFNFRyWE1lT2FJS3kyaEpDZmQxbGFOVHV0TUtxVDBFMGFRczlvamhHNWlxVjdxcXhCaTY3MVhSblZwNUNxRGhSQTdtN2pPZg?oc=5",
+          "date": "2026.12.10",
+          "title": "Analysts Are Bullish on Top Consumer Cyclical Stocks: ARB Corporation (ARBFF), WebBeds Group (WEBJF)",
+          "source": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOWHAzeU1JeGtlcTM5bTBXVzk2bkdyclZRSWhjcXZ2cG9ZS19sdHl1c3pLM2FTTElyZjBYWC04MDE1TC00WkJ2UjZTTWFEbjFJT0lYTlM1MV9fM0oyRW5Nb3F4RDlzNTRndTlCZWdvai1MQ3RaMzZFa2RaSklvbWFjSVZtR2tEbEdpdDZGeVV3OHZleW9FQUdCam16cTVVSFFuT01qUkVjYVFKTDBtWWxENG1lbjVXMjNpOGlaVldwN19rSXVGdEZlSDI4ZXE1cmI0MmY4cmxRSkQ4LURlcDJvbHRSVXhzU0ctaFNfNS13YWFCaE1nLWtHS3llNEFwNkl1NEMxTDBGWThFTXk4?oc=5",
+          "summary": ""
+        },
+        {
+          "date": "2026.12.14",
+          "title": "State Street reports 5.10% voting interest in WebBeds",
+          "source": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ0JuYnpNS1Q3SUM5VW12dmRjVHVSaHQ4Q2hjOXZhWUhTZHZ0UXh0V1hDRnVUVjFVdS1XeDIybmwxMTNMY0NFR1p0X3d0UjBiM0tzdnMtbHN6T1Y5eWprZkFSbnd4VHM0QzZIMFB2TkxfR282UlFjVC0zd08zQlJNWE9uZmpMQ1UxMHN5aEVrTUNONHZ3RGVMNXRCeXo1V1lsRmRlS2ZpNA?oc=5",
           "summary": ""
         }
       ]
@@ -128,10 +128,10 @@
           "summary": ""
         },
         {
-          "date": "2026.11.23",
-          "title": "Tbo Tek Limited Announces Resignation of Vikas Jain as Key Managerial Personnel, Effective January 31, 2027",
-          "source": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcEZZS09yV3QwZ21nZmw3emVJMWVIWHJfMUxCbVhlZ0p2Q3V1ZHlrbVBjb3NlQ3NmRFZBYjFZaDhoT0tiLVlYSTU3VTJkVjBYYTNQRGF3WXk0Ym5uRGprQlUtdVNpQkVGZFdfRWNZaGpqOTFhMk80NDItQW9BaGg3bzdDc0VBUFNxeENXQW5JVkNGVER4ZTNrUTFMMERMZHNKdnYyc0dZUU9rcU02djE0MlF4SGlDcXFGSjNaU0hWOGd5ZjNaa2cwZ0J5RGNpbWphN3pnT2Zxdjh6REtqbUFNeS1rQUZxNEU?oc=5",
+          "date": "2026.07.30",
+          "title": "TBO Tek Ltd posts strong Q1 FY27 performance with early operating leverage driving margin expansion",
+          "source": "ETHospitalityWorld",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUjBRRi1OT3dlNGtVWXJWM0EzSmVuV2FVWlcyeTRaQm5RZTBKa0FiMVpmdTlkQ3dwR1NLXzRkZWxYMFNTS0YxdEthbnpIYUxPTjNUT0JZQmpCSXZnbDFla3pxLXpZbjBwVWJ5bU5PcnY2YjA1SzVvSUJRSnBwYnBBc3J5ODF2THhYdzh4Z1VrYmFXR2pYbUhDS0JyQmNtM2lEQXpsUm5GRlFkZE5XUTNVQ01UMGcxQnphOWsyalBBaWgyR0xfenZxaUZZTG5RNnRZWjhjRmV0V1hZXzA3MFQyLTlSaUd5anMzMXRHczhlT2VSVWlTZDQzZTh4RE1kanPSAYQCQVVfeXFMUDBXbjB1REI5N1hXZXNkeWtWeTc1QUdZRi1uVi1YZ1gyZkVlWllOc0wtQzdQVkJSY0tFV3pZQnVTZGtaZWtDeWQ0Ung5QkhqbHBxVUwyM2plLXZQV01ETmRvajBlTTNYN0QzemFXR3lDdllDazVMRkltVmdIOUFaMGRPTDNUbWlzS1hSamNjWU05NTl0dVlFa1RoMVhQWWVJUXV5dmVLVkduRHRkZFhpMTFKLW5hV0tjRjYxOWRzXzJTZnh1ZDNHd3Ftam5MNHgwU29ZVXY2MkRJUzlTWUIxNDY0ZDBFS2lmckRTei1EY0tkSElKTW9LSHM5c1piaERsaDBpYjU?oc=5",
           "summary": ""
         }
       ]
@@ -179,17 +179,17 @@
           "summary": ""
         },
         {
-          "date": "2026.12.13",
-          "title": "HBX Group unveils ambitious ESG strategy for 2028",
-          "source": "Travel Daily Media",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZHEwZFNpck04VU1qRml4UlR4TGdWUUZWWkZXLW9nRWsxS0tmNlMxNXNGbTU3a0NrWGpad1Rlc1ZPdXpHWThUcENhcW0zZGRVV0J0VTVxMHdqdEtXQmVDMWxzdHdBNDF2T0tzWTRqajQzZUl5NjBLUHFZVEthRjhhMXUwTXczeDhOT1hZ?oc=5",
+          "date": "2026.11.27",
+          "title": "Hotelbeds’ $112 Million Bet as Its Core Business Comes Under Pressure",
+          "source": "Skift",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN012THExSVFuSldJb2xobmVVcDdpMzM4ZnprQXpsUTlmbU94R3FLSTJuaGNzdHo2NWRVUnh6QjlPcmhiM3dBRmpaMkYyOGZjTG4yaVNPdnp2TlIzUGQ3MmFLUzlpVjhGdjF2S19jdUg2dGRmdWJRdl9iQnVKQWRTNUFtWlh6eTIxTUp4bm44eDlDVEZKYnJ3Y2ZEc3Rudw?oc=5",
           "summary": ""
         },
         {
-          "date": "2026.12.01",
-          "title": "HBX Group and Tourism Economics forecast 8% growth in international travel in 2027",
-          "source": "Hospitality Net",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelBSMHVEWm9JSzltVENYaWNVY2NkZEIyS0xhb1ZtZklXUHN3RzZnSXhCazdvN01WMWtvbUJhdUNKdUhuaXNOSzBFbUF2Y09fX1hfa1U3dkhmV0wxV0Q0empWVzB0LTA1TzcxQkxMVFdVbUlYdEZoUlhIREJzWmVHT2hTMy1NZmd6NktRUkFsd1UzT0FmRkpsNDdpcEJRVllpaEtLcG5PODN5WGNqbF9zVkEtR3J1YmhsMm0ydjVubTJhYW8?oc=5",
+          "date": "2026.11.06",
+          "title": "HBX GROUP APPOINTS CARLOS MUÑOZ AS CHIEF EXECUTIVE OFFICER",
+          "source": "Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM19VTGhCQXVhWTdHLWU4bEdWaEg4alNvYkV2bkFmUU1US194RGJYQ1ZpUFAyaVJrRTUzRFpjd0JRaUcwMnJkeUxUeFp5dTJQMk52LWw2bWc2VWJGeHV0dXBXeU1BdndzYXN5OUt4N3dkSXZiczlyMzJ3VFc2U2ZOODRnTkJsajlzZzViaEtPMDlYN1dnMFQxQnpZa0pJRXVwY1hfSzNfVGJvQ1d6RzZQMzA0NzVMbkJtc1E?oc=5",
           "summary": ""
         },
         {
