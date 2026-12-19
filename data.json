@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T02:01:45+00:00",
+  "generated_at_utc": "2026-12-19T01:58:33+00:00",
   "fx_to_usd": {
     "AUD": 0.65,
     "INR": 0.012,
@@ -42,6 +42,13 @@
       "usd_market_cap": null,
       "news": [
         {
+          "date": "2026.12.16",
+          "title": "Total non-current liabilities of WebBeds Group Limited – ASX:WEB",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMnBzLUc3TWtmNk4za0oySng4SmlKZk1wdGZWYUI3XzVXYVRjQ1FUNjNKVHg0clFTMHB5WXNYTmVfeEgzcVlXTUdDcGwzWGFWWkxpZnZCcDZwNVBsVVdyZl9MSHZYNzExbWZTZWQyOXRZYUdCUzdKVG56M2lmS3gtWTlFRGROdUstNEthZXVLX3gwbkVkcXZsU0Zna2Fod3Qz?oc=5",
+          "summary": ""
+        },
+        {
           "date": "2026.11.20",
           "title": "What WebBeds Group Holders Got Wrong Before The Slide",
           "source": "Yahoo Finance",
@@ -49,24 +56,17 @@
           "summary": ""
         },
         {
-          "date": "2026.12.11",
-          "title": "WebBeds Group Ltd Stock | Price | Dividend | News (911549, AU000000WEB7)",
-          "source": "extraETF",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Nc3pNUk93VVdfNU1GU0xsYlctRlBJa3ZLa3FSTUFkbEotSlpnaV8tMU15RTBxckdyYlZsRnJUN05KbnU3enVOLUxIeTRkcU84eWpjLU1aR3p3QVBqYno4?oc=5",
-          "summary": ""
-        },
-        {
-          "date": "2026.12.17",
-          "title": "WebBeds Group (ASX:WEB): Currency and Spanish Tax Charges Shape Its Half-Year Results",
+          "date": "2026.12.18",
+          "title": "WebBeds Group (ASX:WEB): How a Spanish Tax Provision Reshaped Its Half-Year Results",
           "source": "Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeV9scWFsMXJDUWdfX1pIMW9jWW80XzVTVTVuOVB0eFVPcTFnT2VweUpGOWhZSFRNUEZGa2ljNXE4bXMwMkJMMy1PcVdnQkQzemRCZlc2WG93RnlXcnlVYVJlV0tMMVFDUVp1U241blJ1Ym9weF9uQ3p4eEdYQ2poTHdSbkNybUJvX1ZoUzFBalRVOUNWVkZsN3VBZ1BHN3FuZnpXS21qc2FsZzVDVUxudGJaZURUZlcwUU1Kc2dlQUlBbkh1?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUGZSYWpHelNTdEtKX0NSSFQ3bTlsekI2T3JSZ1pjblR4ZGl3T3BId2hrOUR2cEU5SlRNeWFLUXU2LXp3ZGE5U2R4REp0YnB6M2F5VzFjZWczaU96QkhlamFwdGhBVUZTUXo0SHo4Y1ZRZVl5Q2RXSTB4Z3M4S3hEVlBrQmdneUxBZWpLUjVmNGFUZ25XY3lscExYa1lacFJIOGhyVjdLa0IyN2ZLVm5DQTY4eUg?oc=5",
           "summary": ""
         },
         {
           "date": "2026.12.14",
-          "title": "WebBeds Group Reports Change in Director’s Interests",
+          "title": "State Street reports 5.10% voting interest in WebBeds",
           "source": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWlNBT1hzTU0takVLNF8zV3QxdHBiOFVzaDU0WXFkczljWWNzTTBhSTdXNm9oZTJRbWlIdEU1ZGJhMFAwdV94WTRxQVpFT0R0bEdKWXd5dUNJRVd5Q1pjQ3VLZUxPeV9CTFhRMzFZdGJsaHY4M21vM3BRb2dZNG5TZnBNX0d5MEFBaV9lNkFRNlhUSXBVUEJUT2pOd1l6WUtvTHpHRVpB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ0JuYnpNS1Q3SUM5VW12dmRjVHVSaHQ4Q2hjOXZhWUhTZHZ0UXh0V1hDRnVUVjFVdS1XeDIybmwxMTNMY0NFR1p0X3d0UjBiM0tzdnMtbHN6T1Y5eWprZkFSbnd4VHM0QzZIMFB2TkxfR282UlFjVC0zd08zQlJNWE9uZmpMQ1UxMHN5aEVrTUNONHZ3RGVMNXRCeXo1V1lsRmRlS2ZpNA?oc=5",
           "summary": ""
         }
       ]
@@ -114,17 +114,10 @@
           "summary": ""
         },
         {
-          "date": "2026.12.17",
+          "date": "2026.12.18",
           "title": "TBO Tek Trader Analysis | StockIQ",
           "source": "The Economic Times",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3ZJQUZCb3Q2MS0wc0Q1emkzYVNfRUhyeHlPblctbFhhbDBUOWhGTjZQTFZXcVhEOGQ4UDFsZjhRbzhON2Zfbm1QZzF1UTVkLU9pM0VIV0MtRHlmR3JDbzZkVHBBNGpfMDRwdWxCQnVqalVpZW5aaDVjUWdoZVRsNXI5SWtIZw?oc=5",
-          "summary": ""
-        },
-        {
-          "date": "2026.11.03",
-          "title": "TBO Tek Q2 2027 Earnings Call Is Live",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFZHMEVNTUJlWkFPZ0dEMExJZzJuUTVZZWVRUW1FRk1EbXhoeHFsUFJ1N19ZMG50SmlBZmVaWUZFNnNyd3psVG1VUzNKUjE1Zk45V0dGTVBueElLOGxEWGVpYzVlRVI0SjZURzdMVGxEcmFKSHBEbzNMTnBHM2dnMWFDd2Y5V2NQWDY5eGRsTTlhcV80alhrb2hETFpKRWNSMTJRYTRTbVRfdw?oc=5",
           "summary": ""
         },
         {
@@ -132,6 +125,13 @@
           "title": "TBO Tek Q2FY27: Adj EBITDA up 47%, mgmt targets CC growth in Q3",
           "source": "scanx.trade",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSE90WUpFNGNfSnMzZjRTUjBsckZrWWhLaVBXaS1sMURXaWxaWnVic2toY3RFbnVMOGlUcXVCMEF1YVhPZ0JmOGZqd3lkWHZfSHNhZ1hZUmMtR0VuSVpTVnFqVDh0V0s1SVNZS2wzakRqa3lxYm8tY3JaU21tT0FTR1hJWlFaVVF1UmUtbFUzZE9KR3RJenZRb1ZNTzE4TTNfYmhYQ0lUNFBFZFk?oc=5",
+          "summary": ""
+        },
+        {
+          "date": "2026.11.03",
+          "title": "TBO Tek Q2 2027 Earnings Call Is Live",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFZHMEVNTUJlWkFPZ0dEMExJZzJuUTVZZWVRUW1FRk1EbXhoeHFsUFJ1N19ZMG50SmlBZmVaWUZFNnNyd3psVG1VUzNKUjE1Zk45V0dGTVBueElLOGxEWGVpYzVlRVI0SjZURzdMVGxEcmFKSHBEbzNMTnBHM2dnMWFDd2Y5V2NQWDY5eGRsTTlhcV80alhrb2hETFpKRWNSMTJRYTRTbVRfdw?oc=5",
           "summary": ""
         }
       ]
@@ -172,17 +172,17 @@
       "usd_market_cap": null,
       "news": [
         {
-          "date": "2026.12.17",
-          "title": "Jason Soss steps up as HBX Group CCO",
-          "source": "TTG Asia",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1icDlFSW5ubVQwQ01pMzBzekhQZ0Jiek5zbDVMU21TUHhIcTRHdl8xUUdnX0YzZ3V4YW1VNjNwbmlvenREOER1MThxS3R6WG8wYS1oSXp6X213ZXhoSnVwV0E5M3dQa3ppLWJxemRoSXNqSlBhRVF3TEJ6NmU?oc=5",
+          "date": "2026.12.18",
+          "title": "HBX Group launches Incentive Tracking Tool for travel partners",
+          "source": "Travel Daily News International",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUG54S1E1YWVxTWNyR3U2NzhVUXRjWUZoV0VfYWlfM1l1SDF1cUpCbkdVSzFyM250akFiam42TG1CMWhFM1dTQkF0MDVoWng2ZFUzdmdLdC1RZlNVdkxHR0V3WmhqRTJyLXREWTFiSDZjMVRZbl9jR3daWjNfT0NlTmZjRTlLMmYwcENzNjVFQ01jS1dmUm9qN0tJNC1IUQ?oc=5",
           "summary": ""
         },
         {
           "date": "2026.12.17",
           "title": "Jason Soss steps up as HBX Group CCO",
-          "source": "TTGmice",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KVGNRRlFKUXNtVmFiUHYzaUZTZnRRX1o1aFhrNFAwTkRPTzJsMG53QXBWWmxtXzl1eTRrX2Q3eUZBbnFhSXNmV2NDU3lUTl9XdlZoR1dySHBCcjhRVWtRZXdTdnVWQWlSSmM5c2I2b2VwTEFLRkc5a01zdmE?oc=5",
+          "source": "TTG Asia",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1icDlFSW5ubVQwQ01pMzBzekhQZ0Jiek5zbDVMU21TUHhIcTRHdl8xUUdnX0YzZ3V4YW1VNjNwbmlvenREOER1MThxS3R6WG8wYS1oSXp6X213ZXhoSnVwV0E5M3dQa3ppLWJxemRoSXNqSlBhRVF3TEJ6NmU?oc=5",
           "summary": ""
         },
         {
