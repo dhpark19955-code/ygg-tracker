@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T01:58:33+00:00",
+  "generated_at_utc": "2026-12-20T01:46:46+00:00",
   "fx_to_usd": {
     "AUD": 0.65,
     "INR": 0.012,
@@ -42,6 +42,13 @@
       "usd_market_cap": null,
       "news": [
         {
+          "date": "2026.12.07",
+          "title": "Caught Out By WebBeds Group's Fall? Here's What Bears Saw",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWhoYTZ5cGtvWWtsNkU4a1l1QzNCa0RqTkJKOXR4bl9JR1REV2R5YmptNUhoRWplRkFkeWtTamM1RHpPaWxWN1lGNU9lX0s2bW5HYW1yME9IeGNFdHFaSzhJUjVNN2pwc215R1hnWjdFb0ZPSzk5UVlkcWNGODEteWFaZGNTMVlUZ1lneDMtQW1sYkY1N2ljaUFNWWVpUQ?oc=5",
+          "summary": ""
+        },
+        {
           "date": "2026.12.16",
           "title": "Total non-current liabilities of WebBeds Group Limited – ASX:WEB",
           "source": "TradingView",
@@ -49,10 +56,10 @@
           "summary": ""
         },
         {
-          "date": "2026.11.20",
-          "title": "What WebBeds Group Holders Got Wrong Before The Slide",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZV82alZ1U0poQ1ZjcTAyQXIyZWtMNTRKVDVlelplbEJpUzZ5Y1ZCcWF4RnhQeDlCU3c1RXZIR2FhT3RZcWN6em1TWjkycW5fTlRnZ1Y0TXU5TldEY3Y5ZGJ0R21LNTQtaWdMTnJpNy1ucUZ0bkhpaWJmM1dBX3kzeWVwU1JjX0VaWTZna1ZXazE0elhGdmRTWmNjWWw?oc=5",
+          "date": "2026.11.25",
+          "title": "WebBeds Unveils Provisions for Spanish Tax Inquiry",
+          "source": "Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTlBmdWl1aEQ0U0cxamZ6Q1BLVzVKTUt5WEQ2R0VoT0l3TjdwRkh0R1hkcm9leEJiRHRZZzJOSWpJOXdxQ1BlcnVjWHhNVWZydThSekNHTTc1RFJYb2ZWT25NVUlQZTFYMi1BQjg3X01CTzZBZHFkaDVfNkN6QjFzTmNFNU0xRV9ydEJPLWpBdDN3UW8yaEsxVkp2UDZ0QlB4dEtXOQ?oc=5",
           "summary": ""
         },
         {
@@ -60,13 +67,6 @@
           "title": "WebBeds Group (ASX:WEB): How a Spanish Tax Provision Reshaped Its Half-Year Results",
           "source": "Kalkine",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUGZSYWpHelNTdEtKX0NSSFQ3bTlsekI2T3JSZ1pjblR4ZGl3T3BId2hrOUR2cEU5SlRNeWFLUXU2LXp3ZGE5U2R4REp0YnB6M2F5VzFjZWczaU96QkhlamFwdGhBVUZTUXo0SHo4Y1ZRZVl5Q2RXSTB4Z3M4S3hEVlBrQmdneUxBZWpLUjVmNGFUZ25XY3lscExYa1lacFJIOGhyVjdLa0IyN2ZLVm5DQTY4eUg?oc=5",
-          "summary": ""
-        },
-        {
-          "date": "2026.12.14",
-          "title": "State Street reports 5.10% voting interest in WebBeds",
-          "source": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ0JuYnpNS1Q3SUM5VW12dmRjVHVSaHQ4Q2hjOXZhWUhTZHZ0UXh0V1hDRnVUVjFVdS1XeDIybmwxMTNMY0NFR1p0X3d0UjBiM0tzdnMtbHN6T1Y5eWprZkFSbnd4VHM0QzZIMFB2TkxfR282UlFjVC0zd08zQlJNWE9uZmpMQ1UxMHN5aEVrTUNONHZ3RGVMNXRCeXo1V1lsRmRlS2ZpNA?oc=5",
           "summary": ""
         }
       ]
@@ -114,6 +114,13 @@
           "summary": ""
         },
         {
+          "date": "2026.11.03",
+          "title": "TBO Tek Q2 2027 Earnings Call Is Live",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFZHMEVNTUJlWkFPZ0dEMExJZzJuUTVZZWVRUW1FRk1EbXhoeHFsUFJ1N19ZMG50SmlBZmVaWUZFNnNyd3psVG1VUzNKUjE1Zk45V0dGTVBueElLOGxEWGVpYzVlRVI0SjZURzdMVGxEcmFKSHBEbzNMTnBHM2dnMWFDd2Y5V2NQWDY5eGRsTTlhcV80alhrb2hETFpKRWNSMTJRYTRTbVRfdw?oc=5",
+          "summary": ""
+        },
+        {
           "date": "2026.12.18",
           "title": "TBO Tek Trader Analysis | StockIQ",
           "source": "The Economic Times",
@@ -121,17 +128,10 @@
           "summary": ""
         },
         {
-          "date": "2026.12.15",
-          "title": "TBO Tek Q2FY27: Adj EBITDA up 47%, mgmt targets CC growth in Q3",
+          "date": "2026.12.16",
+          "title": "TBO Tek seeks member approval for MD remuneration up to ₹12.15 crore",
           "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSE90WUpFNGNfSnMzZjRTUjBsckZrWWhLaVBXaS1sMURXaWxaWnVic2toY3RFbnVMOGlUcXVCMEF1YVhPZ0JmOGZqd3lkWHZfSHNhZ1hZUmMtR0VuSVpTVnFqVDh0V0s1SVNZS2wzakRqa3lxYm8tY3JaU21tT0FTR1hJWlFaVVF1UmUtbFUzZE9KR3RJenZRb1ZNTzE4TTNfYmhYQ0lUNFBFZFk?oc=5",
-          "summary": ""
-        },
-        {
-          "date": "2026.11.03",
-          "title": "TBO Tek Q2 2027 Earnings Call Is Live",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFZHMEVNTUJlWkFPZ0dEMExJZzJuUTVZZWVRUW1FRk1EbXhoeHFsUFJ1N19ZMG50SmlBZmVaWUZFNnNyd3psVG1VUzNKUjE1Zk45V0dGTVBueElLOGxEWGVpYzVlRVI0SjZURzdMVGxEcmFKSHBEbzNMTnBHM2dnMWFDd2Y5V2NQWDY5eGRsTTlhcV80alhrb2hETFpKRWNSMTJRYTRTbVRfdw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2M2VWx3NGRmMzA0cmo0SVE3SFhPOHlZeWluV2VXRTZMZDFPX3ZaM0pfeDhTQTJBamxZMFZJT1l4RmgwZGZXZTFueEJCWHo4UDlsQVVUbUhoN0dxYjMwZ0dZOFAweVZFRjN6TGhlN0tueFkwUVQ1U2FYTzJwaWhsUTlFcjVXSFJ4UmpGVEdicDNGdW5oYXFFaE00UnBmWmJfWmtQUEV5bzhTbG9DNEZZWHdBTjNwS3NS?oc=5",
           "summary": ""
         }
       ]
@@ -172,13 +172,6 @@
       "usd_market_cap": null,
       "news": [
         {
-          "date": "2026.12.18",
-          "title": "HBX Group launches Incentive Tracking Tool for travel partners",
-          "source": "Travel Daily News International",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUG54S1E1YWVxTWNyR3U2NzhVUXRjWUZoV0VfYWlfM1l1SDF1cUpCbkdVSzFyM250akFiam42TG1CMWhFM1dTQkF0MDVoWng2ZFUzdmdLdC1RZlNVdkxHR0V3WmhqRTJyLXREWTFiSDZjMVRZbl9jR3daWjNfT0NlTmZjRTlLMmYwcENzNjVFQ01jS1dmUm9qN0tJNC1IUQ?oc=5",
-          "summary": ""
-        },
-        {
           "date": "2026.12.17",
           "title": "Jason Soss steps up as HBX Group CCO",
           "source": "TTG Asia",
@@ -193,10 +186,17 @@
           "summary": ""
         },
         {
-          "date": "2026.04.02",
-          "title": "HBX Group case study",
-          "source": "Google Cloud",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKSmE2WkFXTFpUREFLQXNnWGZJRGY1R0ZqYkZSY1JFU3V6Vnh6dFBsWDcwYnJVaHM1SVNKQVBJSExmVWVkVjE5dnF1OEp3dkhQdENNX0RRSQ?oc=5",
+          "date": "2026.12.18",
+          "title": "HBX Group launches Incentive Tracking Tool for travel partners",
+          "source": "Travel Daily News International",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUG54S1E1YWVxTWNyR3U2NzhVUXRjWUZoV0VfYWlfM1l1SDF1cUpCbkdVSzFyM250akFiam42TG1CMWhFM1dTQkF0MDVoWng2ZFUzdmdLdC1RZlNVdkxHR0V3WmhqRTJyLXREWTFiSDZjMVRZbl9jR3daWjNfT0NlTmZjRTlLMmYwcENzNjVFQ01jS1dmUm9qN0tJNC1IUQ?oc=5",
+          "summary": ""
+        },
+        {
+          "date": "2026.12.01",
+          "title": "HBX Group and Tourism Economics forecast 8% growth in international travel in 2027",
+          "source": "Hospitality Net",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelBSMHVEWm9JSzltVENYaWNVY2NkZEIyS0xhb1ZtZklXUHN3RzZnSXhCazdvN01WMWtvbUJhdUNKdUhuaXNOSzBFbUF2Y09fX1hfa1U3dkhmV0wxV0Q0empWVzB0LTA1TzcxQkxMVFdVbUlYdEZoUlhIREJzWmVHT2hTMy1NZmd6NktRUkFsd1UzT0FmRkpsNDdpcEJRVllpaEtLcG5PODN5WGNqbF9zVkEtR3J1YmhsMm0ydjVubTJhYW8?oc=5",
           "summary": ""
         }
       ]
