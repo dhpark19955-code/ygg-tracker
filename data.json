@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T03:45:37+00:00",
+  "generated_at_utc": "2026-12-23T03:14:19+00:00",
   "fx_to_usd": {
     "AUD": 0.65,
     "INR": 0.012,
@@ -35,17 +35,24 @@
         "target_mean": null,
         "target_upside": null,
         "errors": [
-          "quote: HTTP 404 on /quote: {\"code\":404,\"message\":\"This symbol is available starting with the Pro or Venture plan. Consider upgrading now at https://twelvedata.com/pricing\",\"status\":\"error\"}",
+          "quote: HTTP 404 on /quote: {\"code\":404,\"message\":\"You are not authorized to access XASX data. Please visit and follow the instructions at https://twelvedata.com/account/add-ons to request access.\",\"status\":\"error\"}",
           "statistics: HTTP 403 on /statistics: {\"code\":403,\"message\":\"/statistics is available exclusively with pro or ultra or venture or enterprise plans. Consider upgrading your API Key now at https://twelvedata.com/pricing\",\"status\":\"error\"}"
         ]
       },
       "usd_market_cap": null,
       "news": [
         {
-          "date": "2026.12.18",
-          "title": "WebBeds Group Limited (WEB.AX) Stock Price, News, Quote & History",
-          "source": "Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xRkN1S05ySExOLXRFbGN2Q0ZxSHNGTFJudFotVWJScHM0OWtjcDdBcHBQb096NE5uS085aHg3OFlhZ24zVUlrQ0hmZmhxak5FUVBkcw?oc=5",
+          "date": "2026.12.22",
+          "title": "WebBeds Group Limited Market Cap – ASX:WEB",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSTmg1Q2VRTXJJb2VHeG9aUk9Da3lIWi14dTZQWGUxVlRZTlc1b0RLTnZka1RFdTVyeF9hWFpNTmNFZEd6MloyTWVfaWFlXzRFZ3RlanVsaEZqVl9WdXRrc3ZfQWpXdk9RU09RTjh5eEo3TUxm?oc=5",
+          "summary": ""
+        },
+        {
+          "date": "2026.10.17",
+          "title": "What Investors Overlooked Before WebBeds Group Slid",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU09hVkNrUjBtM0tTLTE0cndiZnhGM2pjU3hlMDVOSHJOMmZzTWx5YXVYTzJKZ3B0UjVoMGhpVXp3NkVTd0ZlbXBzZ3NNc1lPWnRrRG5MX2l6aXhrS05NVFNQY0MwV3E3aGIyRDFqWFVjV19Va1doYThGdUFXeENWc1ZDWFotOTRqSXFRdjdrV2x2ZHJKcGFFQmFXUDdTVzdJSEpBYWNnWQ?oc=5",
           "summary": ""
         },
         {
@@ -56,17 +63,10 @@
           "summary": ""
         },
         {
-          "date": "2026.12.16",
-          "title": "Total non-current liabilities of WebBeds Group Limited – ASX:WEB",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMnBzLUc3TWtmNk4za0oySng4SmlKZk1wdGZWYUI3XzVXYVRjQ1FUNjNKVHg0clFTMHB5WXNYTmVfeEgzcVlXTUdDcGwzWGFWWkxpZnZCcDZwNVBsVVdyZl9MSHZYNzExbWZTZWQyOXRZYUdCUzdKVG56M2lmS3gtWTlFRGROdUstNEthZXVLX3gwbkVkcXZsU0Zna2Fod3Qz?oc=5",
-          "summary": ""
-        },
-        {
-          "date": "2026.11.25",
-          "title": "WebBeds Unveils Provisions for Spanish Tax Inquiry",
-          "source": "Morningstar",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTlBmdWl1aEQ0U0cxamZ6Q1BLVzVKTUt5WEQ2R0VoT0l3TjdwRkh0R1hkcm9leEJiRHRZZzJOSWpJOXdxQ1BlcnVjWHhNVWZydThSekNHTTc1RFJYb2ZWT25NVUlQZTFYMi1BQjg3X01CTzZBZHFkaDVfNkN6QjFzTmNFNU0xRV9ydEJPLWpBdDN3UW8yaEsxVkp2UDZ0QlB4dEtXOQ?oc=5",
+          "date": "2026.12.22",
+          "title": "Web Travel Group Limited (ASX:WEB) Scales B2B Hotel Distribution After FY26 Booking Growth",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWmF0QW4xbmRISHl5Mm52TndJaHJtSGE5emc4YWdhRFpKZ3g5MnFDbWhZaUs3WWdjU3ZWZVUySkozLUhvVjdudUJObnhXX29FdnA3ZGN6S3l1OTFreXlNYjNMQkdYUGFPRG5NZHJOdlBpVW1STTIySllVMUVFeFllZmNSdEF5YTAxRF9ERl9nNWhfTlFVLS0xMHNua05FcldBblVkVUhKTVFSWVB5dkJTSXFGYzJQVVU4OVVKLUdsbw?oc=5",
           "summary": ""
         }
       ]
@@ -107,6 +107,13 @@
       "usd_market_cap": null,
       "news": [
         {
+          "date": "2026.12.22",
+          "title": "TBO Tek Ltd. Market Cap – BSE:TBOTEK",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CbE5LeG1jQWpjNnFNSVJsdlVOQzJmNFYwT1hIeW53YndfX2ZudGZqMWdLdWZzLWhtUlVrNFF3b0QybVI0Z2VVMVd5cVVQdkRyWGs5STNjMjlWRUJ5clRSVjRybFFEazZIWGNHUHhKcE4zR25IeVdHSQ?oc=5",
+          "summary": ""
+        },
+        {
           "date": "2026.12.18",
           "title": "TBO Tek Limited (TBOTEK.NS) Stock Price, News, Quote & History",
           "source": "Yahoo! Finance Canada",
@@ -121,14 +128,7 @@
           "summary": ""
         },
         {
-          "date": "2026.12.18",
-          "title": "TBO Tek Ltd. Share Price Today - TBO Tek Ltd. Stock Price Live NSE/BSE",
-          "source": "CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pa1ZnSV9pRFVTZkx4blUyeVZBZVg3aUJzek85SzQyUGsybzdHcXl6Y3ltZzBwMkFMZnFQUlNxb2QzeUNMQkJSZEhiaUxCbTBqaGNCNGpZQ3R4WjVtUFZwS01uaVdiQXVPaHBhSGVBcVExOWNDV0FsLQ?oc=5",
-          "summary": ""
-        },
-        {
-          "date": "2026.12.18",
+          "date": "2026.12.22",
           "title": "TBO Tek Trader Analysis | StockIQ",
           "source": "The Economic Times",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3ZJQUZCb3Q2MS0wc0Q1emkzYVNfRUhyeHlPblctbFhhbDBUOWhGTjZQTFZXcVhEOGQ4UDFsZjhRbzhON2Zfbm1QZzF1UTVkLU9pM0VIV0MtRHlmR3JDbzZkVHBBNGpfMDRwdWxCQnVqalVpZW5aaDVjUWdoZVRsNXI5SWtIZw?oc=5",
@@ -172,10 +172,10 @@
       "usd_market_cap": null,
       "news": [
         {
-          "date": "2026.12.17",
-          "title": "Jason Soss steps up as HBX Group CCO",
-          "source": "TTG Asia",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1icDlFSW5ubVQwQ01pMzBzekhQZ0Jiek5zbDVMU21TUHhIcTRHdl8xUUdnX0YzZ3V4YW1VNjNwbmlvenREOER1MThxS3R6WG8wYS1oSXp6X213ZXhoSnVwV0E5M3dQa3ppLWJxemRoSXNqSlBhRVF3TEJ6NmU?oc=5",
+          "date": "2026.12.22",
+          "title": "Hbx Group International Plc Market Cap – BME:HBX",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTdDh5b3BNZFd4N25NdndXbVR2dnNaTFhDV1lvRTgtQXRCSVh0WTJIZDh2QnhLU1NabWQ0c3pNb0FYOG1vRUNXZTFUaVFRekl6dDVEMXM3N1d5Zmhid3JUNmdCU3k4dVRHM3ZKYzVCb1ZWMlVs?oc=5",
           "summary": ""
         },
         {
@@ -186,10 +186,10 @@
           "summary": ""
         },
         {
-          "date": "2026.12.18",
-          "title": "HBX Group launches Incentive Tracking Tool for travel partners",
-          "source": "Travel Daily News International",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUG54S1E1YWVxTWNyR3U2NzhVUXRjWUZoV0VfYWlfM1l1SDF1cUpCbkdVSzFyM250akFiam42TG1CMWhFM1dTQkF0MDVoWng2ZFUzdmdLdC1RZlNVdkxHR0V3WmhqRTJyLXREWTFiSDZjMVRZbl9jR3daWjNfT0NlTmZjRTlLMmYwcENzNjVFQ01jS1dmUm9qN0tJNC1IUQ?oc=5",
+          "date": "2026.12.17",
+          "title": "Jason Soss steps up as HBX Group CCO",
+          "source": "TTG Asia",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1icDlFSW5ubVQwQ01pMzBzekhQZ0Jiek5zbDVMU21TUHhIcTRHdl8xUUdnX0YzZ3V4YW1VNjNwbmlvenREOER1MThxS3R6WG8wYS1oSXp6X213ZXhoSnVwV0E5M3dQa3ppLWJxemRoSXNqSlBhRVF3TEJ6NmU?oc=5",
           "summary": ""
         },
         {
