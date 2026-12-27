@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T02:51:47+00:00",
+  "generated_at_utc": "2026-12-27T02:23:52+00:00",
   "fx_to_usd": {
     "AUD": 0.65,
     "INR": 0.012,
@@ -108,16 +108,9 @@
       "news": [
         {
           "date": "2026.12.22",
-          "title": "TBO Tek Ltd. Market Cap – BSE:TBOTEK",
+          "title": "TBO Tek Ltd. Market Cap – NSE:TBOTEK",
           "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CbE5LeG1jQWpjNnFNSVJsdlVOQzJmNFYwT1hIeW53YndfX2ZudGZqMWdLdWZzLWhtUlVrNFF3b0QybVI0Z2VVMVd5cVVQdkRyWGs5STNjMjlWRUJ5clRSVjRybFFEazZIWGNHUHhKcE4zR25IeVdHSQ?oc=5",
-          "summary": ""
-        },
-        {
-          "date": "2026.12.24",
-          "title": "TBO Tek’s ₹571.50 Crore Long-Term Rating Upgraded to CARE A; Stable From CARE A-; Stable",
-          "source": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeko3eWF3NUpHaFJma1lOY21RbWRjc1lPTHltQS1zX041MzdsOF9MUHR2emVscnR6a0lDUFZnTUhkZlQ2UzVYSVhWS01jMnBMek1vQW90SHZYT2JkZV9pbklkQmFaaFQ2ZmVabGgtYUZzQmF2X1cxM2g4S3dxTnEyUDcwa2VDUmpmN184c0hJeExJai12X01rcV85LUEyYldXVVhpck90a1hJZjdDcHZSUmlZdG15Mk1jZnRZOWZtMy1KOTR1Wm5BNjFzTXpHZVFO?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Bc1Q0c0tDTW5HdGlhUm51TXBNVzh0UTZYWEd6dUJxTXl4WS12WV9TUVpYa1o0bXRqRDNWRU1SNXAzXzUxVGp6VmpXVHNWZVQwaEZQUnJoQjh2b2E2RlU2ZGdDZ2VLanJFdWVCYnN6MXVvUURkZmVLUg?oc=5",
           "summary": ""
         },
         {
@@ -125,6 +118,13 @@
           "title": "TBO Tek Number of Employees 2026 | Employee Count & Headcount Data",
           "source": "Revelio Labs",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTcGk5bVVVc1JCeU11WFpQRWs0V3lOTGJ0WlNnXzdiQ1c2d2ZqcmVDYnR3X090dGttUmtlZFVmdW5XVl92eExmM253Q2FEdUhuSHhwUUV5TDFzaWVIZWt3TE5MbVV1UQ?oc=5",
+          "summary": ""
+        },
+        {
+          "date": "2026.12.24",
+          "title": "TBO Tek’s ₹571.50 Crore Long-Term Rating Upgraded to CARE A; Stable From CARE A-; Stable",
+          "source": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeko3eWF3NUpHaFJma1lOY21RbWRjc1lPTHltQS1zX041MzdsOF9MUHR2emVscnR6a0lDUFZnTUhkZlQ2UzVYSVhWS01jMnBMek1vQW90SHZYT2JkZV9pbklkQmFaaFQ2ZmVabGgtYUZzQmF2X1cxM2g4S3dxTnEyUDcwa2VDUmpmN184c0hJeExJai12X01rcV85LUEyYldXVVhpck90a1hJZjdDcHZSUmlZdG15Mk1jZnRZOWZtMy1KOTR1Wm5BNjFzTXpHZVFO?oc=5",
           "summary": ""
         },
         {
