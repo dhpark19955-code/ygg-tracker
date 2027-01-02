@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T03:41:19+00:00",
+  "generated_at_utc": "2027-01-02T03:15:19+00:00",
   "fx_to_usd": {
     "AUD": 0.65,
     "INR": 0.012,
@@ -107,6 +107,13 @@
       "usd_market_cap": null,
       "news": [
         {
+          "date": "2027.01.01",
+          "title": "Tbo Tek Ltd (TBOTEK) Financials: Income Statement, Balance Sheet and Cash Flow",
+          "source": "TechGraph",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54SFhCbkxDWGMwNThzaElPQW41a1k5UjVHY1FZRFRiQTVFOVBQSGNVeUZvSmdKQUE4dWo4UHBINDVqSWN6ZFRaUnpIa1FIbU1mVEZmeUhuazljdzJmM283M1VqbmFNNmVWVHk1LTlR?oc=5",
+          "summary": ""
+        },
+        {
           "date": "2026.12.03",
           "title": "TBO Tek Number of Employees 2026 | Employee Count & Headcount Data",
           "source": "Revelio Labs",
@@ -125,13 +132,6 @@
           "title": "TBO Tek Trader Analysis | StockIQ",
           "source": "The Economic Times",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3ZJQUZCb3Q2MS0wc0Q1emkzYVNfRUhyeHlPblctbFhhbDBUOWhGTjZQTFZXcVhEOGQ4UDFsZjhRbzhON2Zfbm1QZzF1UTVkLU9pM0VIV0MtRHlmR3JDbzZkVHBBNGpfMDRwdWxCQnVqalVpZW5aaDVjUWdoZVRsNXI5SWtIZw?oc=5",
-          "summary": ""
-        },
-        {
-          "date": "2026.08.19",
-          "title": "TBO Tek Well Positioned for North America's Luxury Travel Growth, Says Jefferies; Check Target Price",
-          "source": "NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMEQ1MW5vZlE2eHJVXzRzaWwwWmVvWG9XZHFuTjM0aEN2ZlRGWHlHcDJWQVRTb1FNRGJnUUcycHRPWENCNjZCMXZqcUZuS3huNy16c25KT1FXazl5QXFGZXhNNWNhTWVUYW0xbzBEUHFIbUt5YU5PbUszekhqYmFKbE1mcE5KTk5fSHhGRmNUbFFid1RHTWcybWV4NXgyS0xndE9WOG1qbjh1QXVZZDlZa0V3OF9nOU1kNmZLZXhOQUZBR3kzenJDZGlIbzJtaERIYUd5NlhoSy3SAeABQVVfeXFMUF9naDI0TnY1RE11SkRQd0EyTjdBUVgwYnhyNGNvc1BTWF9WOVlNc0ZBbm83ZnNYc2ZvMmZPUXV2Xzk2ejAyQ0xwRXRRTUV1WHpOLW0wMmo1RXBRMlc3ZGVsbFVsMktEbDR0b0lhQmpDN2NQWEJKZ3RNQW5jTjRULVNKQnNhMmFwa01wT2tCQk1MUGNxY3RCZWRqRFVuandBem9MRWVZMEdGRDY3RF83Qm94ZHFNcHNCVXY0Skpwd0xZUE50MGhLazZ4R3ZnT29GcGlsSlpXYzh2TmxnQVhnSUs?oc=5",
           "summary": ""
         }
       ]
@@ -186,17 +186,17 @@
           "summary": ""
         },
         {
-          "date": "2026.12.22",
-          "title": "Hbx Group International Plc Market Cap – BME:HBX",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTdDh5b3BNZFd4N25NdndXbVR2dnNaTFhDV1lvRTgtQXRCSVh0WTJIZDh2QnhLU1NabWQ0c3pNb0FYOG1vRUNXZTFUaVFRekl6dDVEMXM3N1d5Zmhid3JUNmdCU3k4dVRHM3ZKYzVCb1ZWMlVs?oc=5",
-          "summary": ""
-        },
-        {
           "date": "2026.12.17",
           "title": "Jason Soss steps up as HBX Group CCO",
           "source": "TTG Asia",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1icDlFSW5ubVQwQ01pMzBzekhQZ0Jiek5zbDVMU21TUHhIcTRHdl8xUUdnX0YzZ3V4YW1VNjNwbmlvenREOER1MThxS3R6WG8wYS1oSXp6X213ZXhoSnVwV0E5M3dQa3ppLWJxemRoSXNqSlBhRVF3TEJ6NmU?oc=5",
+          "summary": ""
+        },
+        {
+          "date": "2026.12.01",
+          "title": "HBX Group and Tourism Economics forecast 8% growth in international travel in 2027",
+          "source": "Hospitality Net",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelBSMHVEWm9JSzltVENYaWNVY2NkZEIyS0xhb1ZtZklXUHN3RzZnSXhCazdvN01WMWtvbUJhdUNKdUhuaXNOSzBFbUF2Y09fX1hfa1U3dkhmV0wxV0Q0empWVzB0LTA1TzcxQkxMVFdVbUlYdEZoUlhIREJzWmVHT2hTMy1NZmd6NktRUkFsd1UzT0FmRkpsNDdpcEJRVllpaEtLcG5PODN5WGNqbF9zVkEtR3J1YmhsMm0ydjVubTJhYW8?oc=5",
           "summary": ""
         }
       ]
